@@ -3,7 +3,7 @@
 
 Summary:	Front-end for the csound sound processor
 Name:	csoundqt
-Version:	7.4.5
+Version:	7.4.6
 Release:	1
 License:	LGPL-2.0-or-later
 Group:	Sound
@@ -12,12 +12,13 @@ Url:			https://csoundqt.github.io/
 #Source0:	https://github.com/CSoundQt/%%{oname}/archive/%%{oname}-%%{version}.tar.gz
 Source0:	%{oname}-%{version}.tar.xz
 BuildRequires:	byacc
-BuildRequires:	cmake
+#BuildRequires:	cmake
 BuildRequires:	csound >= 7.0.0
 BuildRequires:	desktop-file-utils
 BuildRequires:	doxygen
 BuildRequires:	flex
 BuildRequires:	make
+BuildRequires:qmake-qt6
 BuildRequires:	qt6-qttools-linguist-tools
 BuildRequires:	csound-devel >= 7.0.0
 BuildRequires:	python-qt6-devel
@@ -109,4 +110,4 @@ cp -a images %{buildroot}%{_datadir}/%{name}
 
 # Fix perms
 chmod -x "%{buildroot}%{_datadir}/%{name}/Examples/McCurdy Collection/LiveAudioIn/pitchamdf.csd"
-chmod -x "%{buildroot}%{_datadir}/%{name}/Examples/CsoundQt/K Miscellaneous/Pseudostereo.csd"
+#chmod -x "%%{buildroot}%%{_datadir}/%%{name}/Examples/CsoundQt/K Miscellaneous/Pseudostereo.csd"
