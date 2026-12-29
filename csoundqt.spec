@@ -3,9 +3,9 @@
 
 Summary:	Front-end for the csound sound processor
 Name:	csoundqt
-Version:	7.4.6
+Version:	7.5.0
 Release:	1
-License:	LGPL-2.0-or-later
+License:	LGPL-2.1-or-later
 Group:	Sound
 Url:			https://csoundqt.github.io/
 # Submodules are a pain...
@@ -18,7 +18,7 @@ BuildRequires:	desktop-file-utils
 BuildRequires:	doxygen
 BuildRequires:	flex
 BuildRequires:	make
-BuildRequires:qmake-qt6
+BuildRequires:	qmake-qt6
 BuildRequires:	qt6-qttools-linguist-tools
 BuildRequires:	csound-devel >= 7.0.0
 BuildRequires:	python-qt6-devel
